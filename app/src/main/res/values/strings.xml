@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Words Counter</string>
+    <string name="enter_text">Enter your text:</string>
+    <string name="input_hint">Type something...</string>
+    <string name="select_metric">Select what to count:</string>
+    <string name="btn_count">Count</string>
+    <string name="result_label">Result:</string>
+    <string name="toast_empty">Please enter some text!</string>
+
+    <string-array name="metrics_array">
+        <item>Sentences</item>
+        <item>Words</item>
+        <item>Chars</item>
+        <item>Numbers</item>
+    </string-array>
+</resources>
